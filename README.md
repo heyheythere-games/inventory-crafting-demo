@@ -1,12 +1,13 @@
-# Inventory, Equipment & Crafting System: playable demo
+# Inventory, Equipment & Crafting System · Windows demo
 
-Play the demo of **Inventory, Equipment & Crafting System**, an Unreal Engine plugin by heyheythere, before you buy it.
+Equip the pouch, belt or pack to expand the bag. If you remove gear with a full bag, the extra items land at your feet. You can put the pack back on from the ground.
 
 ## Download
 
-- [Latest release](../../releases/latest): `InventoryDemo-Win64.zip`, for Windows 10 or 11, 64-bit.
-- Unzip it anywhere and run `InventoryDemo.exe`.
-- The demo shows the plugin's version 1.0.0, the same one sold on Fab.
+[Get the 64-bit Windows demo](https://github.com/heyheythere-games/inventory-crafting-demo/releases/latest) for Windows 10 or 11.
+Extract **InventoryDemo-Win64.zip** and run **InventoryDemo.exe**.
+
+This demo shows version 1.1.0. The version available on Fab may differ while updates are under review.
 
 ## Controls
 
@@ -16,22 +17,22 @@ Play the demo of **Inventory, Equipment & Crafting System**, an Unreal Engine pl
 | Look | Mouse | Right stick |
 | Jump | Space | A |
 | Run | Shift, held | Left stick click, held |
-| Inventory | Tab | View |
-| Pick up, open, trade | E | X |
-| Hotbar | 1 to 0 | D-pad left, right |
-| Eat or drink from it |  | D-pad up |
-| Move an item | Drag | A |
-| Split, rotate, drop | Ctrl-drag, R, X | LT, RT, L3 |
-| Use, equip | Right-click | X |
-| Move across, sell | Shift-click | Y |
-| Bag, crafting | Q, E | LB, RB |
-| Controls card | I | D-pad down |
-| Guide | G | Y |
-| Save, load | F5, F9 |  |
-| Start over | R, twice | Menu, twice |
-| Pause | Esc |  |
+| Open or close inventory | Tab | View |
+| Reach worn gear | Click a slot | Press left from the bag's first column, then left again to cross the character |
+| Interact in the world | E | X |
+| Equip or use in the inventory | Double-click | X |
+| Move a stack | Drag | A to pick up, A to place |
+| Move a full stack to or from a chest | Shift-click | Y |
+| Assign a shortcut | Point at a bag item and press a number key | A on the item, then A on the shortcut |
+| Change pages | Q / E | LB / RB |
+| Use a shortcut | Number keys | D-pad up |
+| Select a shortcut | Mouse wheel | D-pad left / right |
+| Show the controls card | I | D-pad down |
+| Open the demo guide | G | Y |
+| Save or load in solo play | F5 / F9 | |
+| Restart and erase the demo save | R twice | Menu twice |
+| Pause | Esc | |
 
 ## More
 
-- Guide: https://heyheythere.com/docs/inventory-crafting/
-- Support: spyridwn.pd@gmail.com
+[Illustrated guide](https://heyheythere.com/docs/inventory-crafting/) · [Support](mailto:spyridwn.pd@gmail.com)
